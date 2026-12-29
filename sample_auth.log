@@ -1,0 +1,10 @@
+
+Aug 10 10:15:21 server sshd: Failed password for admin from 203.0.113.10 port 51234 ssh2
+Aug 10 10:15:25 server sshd: Failed password for admin from 203.0.113.10 port 51235 ssh2
+Aug 10 10:15:30 server sshd: Failed password for root from 203.0.113.10 port 51236 ssh2
+Aug 10 10:15:35 server sshd: Failed password for admin from 203.0.113.10 port 51237 ssh2
+Aug 10 10:15:40 server sshd: Failed password for root from 203.0.113.10 port 51238 ssh2
+Aug 10 10:16:10 server sshd: Accepted password for admin from 203.0.113.10 port 51239 ssh2
+Aug 10 10:18:12 server sshd: Failed password for user from 198.51.100.20 port 51240 ssh2
+Aug 10 10:18:20 server sshd: Failed password for user from 198.51.100.20 port 51241 ssh2
+Aug 10 10:20:05 server sshd: Accepted password for student from 192.0.2.15 port 51242 ssh2

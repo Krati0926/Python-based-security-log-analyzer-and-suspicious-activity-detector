@@ -1,0 +1,5 @@
+IP Address,Activity,Severity
+203.0.113.10,Successful login after repeated failures,High
+203.0.113.10,5 failed login attempts,High
+198.51.100.20,2 failed login attempts,Low
+192.0.2.15,0 failed login attempts,Low
